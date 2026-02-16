@@ -1,0 +1,68 @@
+\chapter{Methodology}
+\label{chap:methodology}
+
+\hspace{\parindent} You discuss the method that you used in your 
+research in this chapter. For example, it can be a discussion on the 
+experimental set-up you used and how you acquired your experimental 
+data. It can be about the algorithm of a computer program you constructed 
+to simulate the behavior of a system and how you acquired your numerical 
+data. Or it can be the background theoretical derivations of the 
+equations you arrive at to analytically describe the behavior and 
+properties of physical systems.
+
+\section{How to display figures}
+\label{sec:figures}
+
+\hspace{\parindent} Figures can be added using the {\tt figure} 
+environment. The file formats that \LaTeX~ can recognize include JPG, PNG,
+BMP, PS, PDF, and EPS. However, it is recommended that you use the EPS
+format because it is vector scalable and produces sharp and accurately
+colored images in your manuscript. If your plotting software does not
+produce output in the EPS format, you can use a graphics software such as
+the GNU Image Manipluation Program (GIMP) or Adobe Photoshop to convert the
+output images into the EPS format.
+
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=0.6\columnwidth,clip]{Figures/samplefigure.eps}
+  \caption{A sample figure created using XmGrace in the EPS format. If your
+    figure files are in other formats such as JPG, PNG, or BMP, use a
+    graphics software such as GIMP or Adobe Photoshop to convert them to
+    the EPS format. \LaTeX~ can also process the other figure formats but
+    the output looks better in a scalable format such as EPS.}
+  \label{fig:sampleFig}
+\end{figure}
+
+Shown in Fig.~\ref{fig:sampleFig} is a figure created using XmGrace in the
+EPS format. Notice that the width of the figure can be manually adjusted
+using {\tt width} command. The \LaTeX~ source code for displaying the figure
+is shown below.
+
+{\small
+\begin{verbatim}
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=0.6\columnwidth]{Figures/samplefigure.eps}
+  \caption{A sample figure created using XmGrace in the EPS format. If your
+    figure files are in other formats such as JPG, PNG, or BMP, use a
+    graphics software such as GIMP or Adobe Photoshop to convert them to
+    the EPS format. \LaTeX~ can also process the other figure formats but
+    the output looks better in a scalable format such as EPS.}
+  \label{fig:sampleFig}
+\end{figure}
+\end{verbatim}
+}
+
+In the {\tt figure} environment, figures are incorporated using the
+\verb+\includegraphics+ command. The width of the figure can be adjusted
+using \verb+[width=0.6\columnwidth]+, which means that the figure's 
+width is $60 \%$ of the total width of the column. The \verb+\centering+
+command centers the figure horizontally and the \verb+\label+ gives a
+name to the figure. You can use this name when referring to the figure
+using the \verb+\ref+ command.
+
+You may encounter difficulty in positioning figures since \LaTeX~ arranges
+the spacing automatically. If you want to manually arrange the vertical
+spacing, you may want to place a \verb+\FloatBarrier+ before each section
+or subsections to ensure that figures for different sections do not mix up. 
+In addition, you can also force a \verb+\pagebreak+ or a \verb+\newpage+.

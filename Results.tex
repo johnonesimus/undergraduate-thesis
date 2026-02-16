@@ -1,0 +1,173 @@
+\chapter{Results and Discussion}
+\label{chap:results}
+
+\hspace{\parindent} You present and analyze your results in this chapter.
+
+\section{Displaying equations and sub-equations}
+\label{sec:equations}
+
+\hspace{\parindent} Equations can be displayed in \LaTeX~ using the 
+{\tt align} environment. For example, the Schr\"odinger equation can be 
+displayed as
+\begin{align}
+  -\frac{\hbar^2}{2 m} \nabla^2 \Psi + V \Psi = i \hbar 
+  \frac{\partial \Psi}{\partial t},
+  \label{eq:schrodinger}
+\end{align}
+where $m$ is the particle's mass, $\hbar$ is Planck's constant, $V$ is
+the potential, and $\Psi$ is the wave function of the particle. Notice 
+how symbols like $\nabla$ are represented as \verb+\nabla+ in \LaTeX. 
+Some of the more common \LaTeX~ math symbols are shown below. You can also
+display mathematical symbols within a sentence by enclosing it with the
+dollar sign \verb+$+. For example, \verb+$\alpha$+ will show $\alpha$.
+Some of the commonly used symbols in scientific documents are shown in 
+Tables~\ref{tab:greek} and \ref{tab:mathsymb}
+
+\begin{table}[!h]
+\centering
+\begin{tabular}{llllllll}
+$\alpha$ & \verb+\alpha   + & $\theta$ & \verb+\theta   + & $o$ 
+& \verb+o   + & $\tau$ & \verb+\tau+\\
+$\beta$ & \verb+\beta   + & $\vartheta$ & \verb+\vartheta   +
+& $\pi$ & \verb+\pi   + & $\upsilon$ & \verb+\upsilon   +\\
+$\gamma$ & \verb+\gamma+ & $\iota$ & \verb+\iota+ & $\varpi$
+& \verb+\varpi   + & $\phi$ & \verb+\phi+\\
+$\delta$ & \verb+\delta+ & $\kappa$ & \verb+\kappa+ & $\rho$ 
+& \verb+\rho+ & $\varphi$ & \verb+\varphi+\\
+$\epsilon$ & \verb+\epsilon+ & $\lambda$ & \verb+\lambda+
+& $\varrho$ & \verb+\varrho+ & $\chi$ & \verb+\chi+\\
+$\varepsilon$ & \verb+\varepsilon   + & $\mu$ & \verb+\mu+ 
+& $\sigma$ & \verb+\sigma+ & $\psi$ & \verb+\psi+\\
+$\zeta$ & \verb+\zeta+ & $\nu$ & \verb+\nu+
+& $\varsigma$ & \verb+\varsigma   + & $\omega$ & \verb+\omega+\\
+$\eta$ & \verb+\eta+ & $\xi$ & \verb+\xi+\\
+\\
+$\Gamma$ & \verb+\Gamma+ & $\Lambda$ & \verb+\Lambda+
+& $\Sigma$ & \verb+\Sigma+ & $\Psi$ & \verb+\Psi+\\
+$\Delta$ & \verb+\Delta+ & $\Xi$ & \verb+\Xi+
+& $\Upsilon$ & \verb+\Upsilon+ & $\Omega$ & \verb+\Omega+\\
+$\Theta$ & \verb+\Theta+ & $\Pi$ & \verb+\Pi+ & $\Phi$ & \verb+\Phi+\\
+\end{tabular}
+\caption{Table of symbols for lowercase and uppercase Greek letters.}
+\label{tab:greek}
+\end{table}
+
+\begin{table}[!h]
+\centering
+\begin{tabular}{llllllll}
+$\pm$ & \verb+\pm+ & $\leq$ & \verb+\leq+ & $\leftarrow$ & 
+\verb+\leftarrow+ & $\emptyset$ & \verb+\emptyset   +\\
+$\mp$ & \verb+\mp+ & $\geq$ & \verb+\geq+ & $\rightarrow$
+& \verb+\rightarrow   + & $\nabla$ & \verb+\nabla+\\
+$\times$ & \verb+\times+ & $\equiv$ & \verb+\equiv+ 
+& $\hbar$ & \verb+\hbar+ & $\partial$ & \verb+\partial+\\
+$\div$ & \verb+\div+ & $\sim$ & \verb+\sim+ 
+& $\imath$ & \verb+\imath+ & $\infty$ & \verb+\infty+\\
+$\ast$ & \verb+\ast+ & $\ll$ & \verb+\ll+ & $\Re$ & \verb+\Re+
+& $\sum$ & \verb+\sum+\\
+$\star$ & \verb+\star+ & $\gg$ & \verb+\gg+ & $\Im$ & \verb+\Im+
+& $\prod$ & \verb+\prod+\\
+$\circ$ & \verb+\circ+ & $\approx$ & \verb+\approx+ 
+& $\prime$ & \verb+\prime+ & $\int$ & \verb+\int+\\
+$\bullet$ & \verb+\bullet   + & $\propto$ & \verb+\propto   +
+& $\dagger$ & \verb+\dagger+ & $\oint$ & \verb+\oint+\\
+$\cdot$ & \verb+\cdot+ & $\neq$ & \verb+\neq+ & $\ddagger$
+& \verb+\ddagger+\\
+\end{tabular}
+\caption{Table of commonly used mathematical symbols in physics.}
+\label{tab:mathsymb}
+\end{table}
+
+Superscripts are preceded by the hat \verb+^+ symbol while subscripts 
+are preceded by an underscore \verb+_+ symbol. For example, $a^{3.2x}$ 
+is written as \verb+a^{3.2x}+ while $b_{10,10}$ is written as 
+\verb+b_{10,10}+. Vectors such as $\vec{\nabla}$ and $\vec{A}$ are
+written as \verb+\vec{\nabla}+ and \verb+\vec{A}+. The square root
+$\sqrt{x+y}$ is written as \verb-\sqrt{x+y}-, a fraction such as
+$\frac{1}{2}$ is written as \verb+\frac{1}{2}+, a sum such as
+$\sum_{n=0}^{\infty} x^{-n}$ is written as 
+\verb+\sum_{n=0}^{\infty} x^{-n}+, and an integral such as 
+$\int_0^{\infty} x^{-2} dx$ is written as \verb+\int_0^{\infty} x^{-2} dx+.
+Don't forget to enclose mathematical formulas with the dollar signs.
+
+It is sometimes necessary for long formulas to occupy more than one line.
+For example,
+\begin{equation}
+\begin{split}
+\frac{\partial f}{\partial t} dt\, d^3\vec{r}\, d^3\vec{v} = & -\left[
+\frac{\partial}{\partial x} (f\dot{x}) + \frac{\partial}{\partial y}
+(f \dot{y}) + \frac{\partial}{\partial z} (f \dot{z})\right.\\
+& + \left.\frac{\partial}{\partial v_x} (f \dot{v}_x) + \frac{\partial}
+{\partial v_y} (f \dot{v}_y) + \frac{\partial}{\partial v_z}
+(f \dot{v}_z)\right] dt\, d^3\vec{r}\, d^3\vec{v},
+\end{split}
+\label{eq:long}
+\end{equation}
+where the formula is continued on to the second line. For such formulas,
+both the {\tt equation} and the {\tt split} environments are used, as 
+well as the ampersand \verb+&+ symbol representing a tab and the 
+double-backslash \verb+\\+ symbol representing the next line command. 
+See the source code for further details. It is important to note that
+the whole formula is named by one equation number only, i.e.,
+Eq.~(\ref{eq:long}). You can also display two equations in two consecutive
+lines, where each equation is numbered. For example, the Fourier and
+inverser Fourier transform of a function $f(x)$ are
+\begin{align}
+F(k) & = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} f(x)\, e^{i k x}\, dx,\\
+f(x) & = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} F(k)\, e^{-i k x}\, dk.
+\label{eq:ft}
+\end{align}
+Notice that both equations are numbered separately. You can also display 
+a set of equations that are numbered like the following:
+\begin{subequations}
+  \begin{equation}
+    \vec{\nabla} \cdot \vec{D} = \rho,
+    \label{eq:gauss}
+  \end{equation}
+  \begin{equation}
+    \vec{\nabla} \cdot \vec{B} = 0,
+    \label{eq:monopole}
+  \end{equation}
+  \begin{equation}
+    \vec{\nabla} \times \vec{E} = -\frac{\partial \vec{B}}{\partial t},
+    \label{eq:faraday}
+  \end{equation}
+  \begin{equation}
+    \vec{\nabla} \times \vec{H} = \vec{J} + \frac{\partial \vec{D}}
+    {\partial t},
+    \label{eq:ampere}
+  \end{equation}
+\end{subequations}
+where the {\tt subequations} environment is used. You can then refer to
+each subequation separately, i.e., Eqs.~(\ref{eq:gauss}), 
+(\ref{eq:monopole}), (\ref{eq:faraday}), and (\ref{eq:ampere}).
+
+Matrices can be displayed using the {\tt array} environment. For example,
+you can display the $3\times3$ matrix
+\begin{equation}
+\left( \begin{array}{ccc}
+  1 & 0 & 3\\
+  0 & 2 & -1\\
+  -1 & 0 & 1\\
+  \end{array}\right)
+\end{equation}
+and a matrix equation
+\begin{equation}
+\left( \begin{array}{ccc}
+  1 & 0 & 3\\
+  0 & 2 & -1\\
+  -1 & 0 & 1\\
+  \end{array}\right)
+\left( \begin{array}{c}
+  x\\
+  y\\
+  z\\
+  \end{array}\right)
+= \left( \begin{array}{c}
+  0\\
+  1\\
+  1\\
+  \end{array}\right),
+\end{equation}
+where the {\tt array} environment is used in conjunction with the
+{\tt equation} environment. See the source code for more details.

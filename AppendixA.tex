@@ -1,0 +1,58 @@
+\chapter{Sample Appendix}
+\label{chap:appendix1}
+
+\hspace{\parindent} This is an example of an appendix.  Note that this 
+file has been included \textbf{after} the line {\tt appendix} in the
+{\tt End Matter} section of {\tt Main.tex}.
+
+\section{Equations in the Appendix}
+\label{sec:eqappendix}
+
+\hspace{\parindent} You don't need to worry about equations within
+the Appendix since \LaTeX~ will automatically format the equation numbers 
+for you. For example,
+\begin{align}
+    c^2 = a^2 + b^2
+    \label{eq:appendixeqn}
+\end{align}
+becomes the Pythagorean theorem where $c$ is the length of the longest 
+side of any right triangle.
+
+\section{Codes as appendix}
+\label{sec:codeappendix}
+
+\hspace{\parindent} You can include your computer codes if needed.
+To do this, you may use {\tt verbatim} environment as follows. 
+\textbf{WARNING:} All {\tt verbatim} and {\tt verbatiminput} 
+environments should always be treated as separate paragraphs.  When 
+included in a text paragraph, it may reduce the default $1.5$ line 
+spacing to single line spacing.
+
+{\small
+\begin{verbatim}
+ #include <iostream>
+ using std::cout;
+ using std::endl;
+
+ int main( void )
+ {
+    cout << "Hello world!" << endl;
+    return 0;
+ }
+\end{verbatim}
+}
+
+The \verb+{\small }+ bracketed region is used to lower the font
+size of the entire verbatim text. You can also include long lines of 
+code written in another file. For example, suppose your code is in a 
+file named {\tt myprog.f95} in the {\tt Codes} folder. To include the 
+code, use the \verb+\verbatiminput+ command\\
+\hspace*{1.2in} \verb+\verbatiminput{``Codes/myprog.f95''}+\\
+and will be displayed as:
+
+{\small
+ \verbatiminput{"Codes/myprog.f95"}
+}
+
+If you want to include an updated version of your code, simply overwrite
+the previous code in the folder and then typeset {\tt Main.tex}.

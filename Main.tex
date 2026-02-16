@@ -1,0 +1,72 @@
+%--------------------------------------------------------------------------
+%   File name: Main.tex
+%   This is the LaTeX template for the BS Applied Physics undergraduate 
+%   thesis at UPLB.
+%   
+%   Version history:
+%      2012.03.19: cmnpinol
+%           - reduced margins, modified certification page, list of tables
+%      2020.06.05: eccuansing
+%           - revised text to include LaTeX tutorial
+%           - added Appendix 2: Draft of your journal article
+%      2022.07.03: eccuansing
+%           - fixed broken figures
+%--------------------------------------------------------------------------
+\documentclass{imsphy}
+
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{verbatim}
+\usepackage{setspace}
+\usepackage[square,numbers,sort&compress]{natbib}
+
+%--------------------- Front Matter ---------------------------------------
+\title{Transformation of Primordial Cosmological Perturbations under the Invertible Higher-Derivative Disformal Transformation}
+\author{John Onesimus G. Ancheta}
+\adviser{Allan L. Alinea}{Ph.D.}
+\coadviser{Joshwa DJ. Ordoñez}{}  % optional (place a % if not needed)
+\reader{Werner K. Heisenberg}{Ph.D.}    % Thesis Committee Chair
+\head{Marie S. Curie}{Ph.D.}
+\director{Albert Einstein}{Ph.D.}
+\dean{Maribel L. Dionisio-Sese}{D.Sc.}
+\gradyear{2023}
+\gradmonth{August}
+\defenseDate{5 August 2022}
+
+% Author details for the Abstract
+\surname{Feynman}
+\firstname{Richard}
+\midinitial{P}
+
+% Optional Preliminary pages (edit corresponding .tex file as needed)
+\dedication{\input{Dedication.tex}}
+\biosketch{\input{Biosketch.tex}}
+\acknowledgments{\input{Acknowledgments.tex}}
+
+% Required
+\abstract{\input{Abstract.tex}}
+\pacs{03.67.Hk (Quantum Communication), 78.30.Ly (Raman spectra of 
+disordered solids), 85.30.Hi (Schottky barrier diodes)}
+
+\begin{document}
+
+% do not remove the following two lines
+\maketitle
+\makePrelim
+
+%----------------------- Main Matter --------------------------------------
+\input{Introduction.tex}
+\input{LitReview.tex}
+\input{Methodology.tex}
+\input{Results.tex}
+\input{Conclusion.tex}
+
+%----------------------- End Matter ---------------------------------------
+\appendix
+\input{AppendixA.tex}
+\input{AppendixB.tex}
+
+% Bibliography
+\input{References.tex}
+
+\end{document}

@@ -1,0 +1,135 @@
+\chapter{Draft of Journal Article}
+\label{chap:article}
+
+\begin{singlespace}
+
+\begin{center}
+{\Large {\bf Place the title of the draft of your journal article here}}\\
+\vspace{0.3cm}
+Richard P. Feynman$^\ast$ and John A. Wheeler\\
+\vspace{0.2cm}
+{\it Institute of Mathematical Sciences and Physics, University of the 
+Philippines Los Ba\~nos, Laguna 4031, Philippines}\\
+$^\ast$Corresponding author: rpfeynman@up.edu.ph
+\vspace{0.5cm}
+
+\begin{minipage}{5in}
+{\bf Abstract}\\
+This is the abstract of the article. Keep it as short as possible.
+{\bf Note that this journal article draft is required as one of the
+appendices in your thesis manuscript. Also note that the required maximum
+length of this article is 4 pages only.} As such, you must carefully
+decide which part of your thesis work should be included in this article.\\
+
+Keywords: Keyword 1, keyword 2, keyword 3
+\end{minipage}
+\end{center}
+
+\vspace{0.5cm}
+
+\noindent{\large {\bf 1 Introduction}}
+
+\noindent This is the template for the draft of your journal article. 
+You should write this draft in such a way that it is ready for submission 
+to the annual Samahang Pisika ng Pilipinas Physics Congress. Use the same 
+\LaTeX~ commands and environments for equations, figures, and tables 
+discussed in the thesis template. For the references, this article
+draft and your thesis are going to use the same bibliography. Use the
+\verb+\cite+ command to cite a reference. For example, we can cite
+Leslie Lamport's book \cite{lamport1994} using \verb+\cite{lamport1994}+.
+{\bf Note that the maximum length of your article draft is 4 pages only}.
+
+Notice that in this draft, the first paragraph of every section is not
+indented. Subsequent paragraphs of the same section, however, are
+automatically indented, just like this paragraph.
+
+\vspace{0.5cm}
+
+\noindent{\large{\bf 2 Adding equations, figures, and tables}}
+
+\noindent You add equations in this draft in exactly the same way as you
+did in the thesis. For example, Schr\"odinger's equation is
+\begin{align}
+  -\frac{\hbar^2}{2 m} \nabla^2 \Psi + V \Psi = i \hbar 
+  \frac{\partial \Psi}{\partial t},
+  \label{eq:draftschrodinger}
+\end{align}
+where $m$ is the particle's mass, $\hbar$ is Planck's constant, $V$ is
+the potential, and $\Psi$ is the wave function of the particle. You can
+use either the {\tt align} environment, the combination of the 
+{\tt equation} and {\tt split} environments, or the combination of the
+{\tt subequation} and {\tt equation} environments, as described in the
+thesis template Chapter~\ref{chap:results}. Note, however, that you must
+modify the \verb+\label+ of the equations, figures, and tables that you
+add in this draft. The previous labels were already assigned to the 
+previous equations (in your thesis) and so you need to rename them here.
+Another reason for renaming equations, figures, and tables in this draft 
+is that for this draft, you must only refer to equations, figures, and 
+tables that appear within the draft.
+
+Follow the same procedure discussed in Chapter~\ref{chap:methodology}
+when placing a figure in this draft article. For example, let's add
+the same figure shown in Fig.~\ref{fig:sampleFig} in 
+Chapter~\ref{chap:methodology}.
+
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=0.6\columnwidth,clip]{Figures/samplefigure.eps}
+  \caption{A sample figure created using XmGrace in the EPS format.}
+  \label{fig:draftsampleFig}
+\end{figure}
+
+Tables are added in exactly the same way as shown in 
+Chapter~\ref{chap:results}. For example, let's use the {\tt table} and
+{\tt tabular} environments to add a table below.
+
+\begin{table}[!h]
+\centering
+\begin{tabular}{|l|c|c|r|}
+\hline
+DAY & INPUT & OUTPUT & STATUS\\
+\hline \hline
+Monday & $3.1$ & $0$ & initial\\
+Tuesday & $4.0$ & $0.5$ & start\\
+Wednesday & $2.2$ & $1.2$ & middle\\
+Thursday & $5.8$ & $2.3$ & middle\\
+Friday & $5.5$ & $0.9$ & end\\
+\hline
+\end{tabular}
+\caption{Sample table in the draft article.}
+\label{tab:draftsample}
+\end{table}
+
+Note that a \verb+\vspace{0.5cm}+ must be placed after every section to
+ensure proper spacing.
+
+\vspace{0.5cm}
+
+\noindent{\large{\bf 3 Methodology}}
+
+\noindent In this section, you discuss the procedure and methodology that 
+you used to acquire your results.
+
+\vspace{0.5cm}
+
+\noindent{\large{\bf 4 Results and discussion}}
+
+\noindent You analyze and discuss your results in this section of your 
+draft article.
+
+\vspace{0.5cm}
+
+\noindent{\large{\bf 5 Summary and conclusion}}
+
+\noindent You summarize the important parts of the procedure and methodology
+that you used, summarize your results, and then make conclusions in the 
+section of your draft article.
+
+\vspace{0.5 cm}
+
+\noindent{\large{\bf Acknowledgments}}
+
+\noindent The author acknowledges financial support in writing my thesis
+from DOST.
+
+\end{singlespace}
