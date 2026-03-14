@@ -1,36 +1,343 @@
 \chapter{Review of Related Literature}
 \label{chap:review}
 
-\section{Motivation and Overview}
-\hspace{\parindent} Primordial cosmological perturbations are quantum fluctuations that served as seeds 
-in the early universe for what we nowadays see as large scale structures. 
-We ask the question: what's the "nature" of the perturbations brought upon these primordial quantum fluctuations,
-and how do they affect space-time? 
+\section*{Motivation and Overview}
+\hspace{\parindent}
+Primordial cosmological perturbations originate from quantum fluctuations and served as seeds
+in the early universe for what we nowadays see as large-scale structure.
+We ask the question: what is the ``nature'' of these perturbations, and how do they affect spacetime?
 
-Before we get to understand such perturbations, we begin by discussing the concordance model of 
-cosmology. One way to look
+Before we get to understand such perturbations, we begin by discussing the concordance model of
+cosmology. We first look at the universe that we see today, then trace back its history.
+We lay down the details of how the hot Big Bang Model (BBM), while successful, faces puzzles such as
+the horizon and flatness problems when trying to account for the observed flat, homogeneous, and
+isotropic universe. We then motivate the need for inflationary cosmology.
+The catch is the existence of a scalar field, the \textit{inflaton}, which drove an early period of
+accelerated expansion.
+
+We trace back to our original goal of understanding primordial cosmological perturbations. However,
+we must take into account that during inflation the inflaton background and its fluctuations
+coexisted, and the metric itself must fluctuate as well.
+Having established these as the ingredients of the perturbations, we tackle how they affect the
+line element, $ds^2$.
+
+In order to convince ourselves that our mathematics is consistent (and that our physical conclusions
+do not depend on how we choose our variables), we perform a frame transformation.
+Given the presence of a scalar field and the spacetime background, a natural and sufficiently general
+class of frame transformations is the conformal/disformal class, where the transformed metric is built
+from $g_{\mu\nu}$ and $\phi$ (and its derivatives). We then discover that some perturbations are
+invariant under these transformations, while some are not.
+
+To further convince ourselves, we ``stretch'' the transformed perturbations, i.e., we take the
+superhorizon limit $k/(aH)\to 0$. Here, we expect that on sufficiently large scales the relevant
+physical perturbations should exhibit the same conserved behavior, so that the transformed description
+recovers the same large-scale physics as the untransformed one.
+
+
+
+\section{The Expanding Universe}
+\subsection{Universe at Large}
+\begin{itemize}
+    \item We need a "ruler" for the interconnected nature of space and time. 
+    In Euclidean space, the distance formula is gven by 
+    \begin{equation}
+    dl^2 = dx^2 + dy^2 + dz^2 = \delta_{ij}dx^idx^j
+    \label{eq:label}
+    \end{equation}
+    Notice that we have rewritten this with the Kronecker delta. Let us dive deeper into 
+    what this serves us.
+    
+    Let us consider our polar cooridnates given by 
+    \begin{equation}
+    ds^2 = dr^2 + r^2d \theta^2
+    \label{eq:label}
+    \end{equation}
+    instead of using our Kronecker delta, we choose to label this with $g_{ij}$. 
+    Clearly, $g_{\theta \theta} = r^2$. But notice that the actual accompanying distance
+    is actually $ds_{\theta} = \sqrt{g_{\theta \theta}}d \theta$. In essence, what we have as $ds^2$ is not the complete 
+    story; we need the metric $g_{\mu \nu}$ to tell us how to scale.  
+    
+    Einstein's theories have well established the fact that space and time are intertwined.
+    A fully geometric ruler is not sufficient. Thankfully, we just need to attach
+    a factor of time. 
+
+    \begin{equation}
+    d s ^ { 2 } = - d t ^ { 2 } + a ^ { 2 } ( t ) \, \delta _ { i j } \mathrm { d } x ^ { i } \mathrm { d } x ^ { j }
+    \label{eq:label}
+    \end{equation}
+
+    \item \textbf{The curvature of spacetime}. 
+
+    \begin{equation}
+    G _ { \mu \nu } = R _ { \mu \nu } - \frac { 1 } { 2 } R g _ { \mu \nu }
+    \label{eq:label}
+    \end{equation}
+\end{itemize}
+\hspace{\parindent}
+\begin{itemize}
+    \item The universe is expanding and so there must be a way 
+    to describe coordinates in an expanding universe, the rate of this expansion is 
+    parametrized by the unitless parameter called the scale factor $a(t)$. For convenience we define the \textbf{comoving coordinate system} 
+    that also stretches at the rate of the expansion of the universe. In essence, if we define 
+    a point in space time a comoving $x^i$, then in order to preserve that point's distance, then it must be $r^i / a(t)$.  
+    \subitem In essence, the comoving distance is 
+    \begin{equation}
+     \chi = d(t)/a(t)
+    \label{eq:label}
+    \end{equation}
+    where $d(t)$ is the physical distance. \textbf{Comoving coordinates $(x,y)$ 
+    are labels that move with the expanding universe}.
+    \item The caveat is the expansion rate of the universe is not a constant. Different epochs and eras of the universe 
+    have different corresponding expansion rates. We define the Hubble paramater as 
+    \subitem
+    \begin{equation}
+    H \equiv \frac{\dot{a}}{a}
+    \label{eq:label}
+    \end{equation}
+    this is in essence, \textbf{the growth rate of the universe} with respect to some reference frame. 
+\end{itemize}
+
+\textbf{ i have a flat FLRW metric for the homogenous and flat universe we see today which takes care of the LHS of the EFE; meanwhile I have a perfect fluid universe, a consequence of homogeneity and this takes care of the RHS of EFE. Plugging both will result to the Friedmann equations?}
+
+\section{Inflation and the Shortcomings of Bigbang}
+Using the Big Bang Model to predict the universe 
+that we see today will lead to a contradiction. The observed 
+universe is, on large scales, homogenous and flat. As we shall soon see,
+cosmological inflation contains a mechanism to solve the problems 
+of the hot Big Bang:
+\begin{itemize}
+    \item \textbf{Horizon problem}: why do causally disconnected properties have similar properties?
+    \item \textbf{Flatness problem}: what is the fine-tine tuning of the initial conditions, and why is the universe, at large, flat?
+    \item \textbf{Superhorizon correlations}: why are there correlations in the Cosmic Microwave Background (CMB) that extend over distances
+    larger than light could've traveled?
+\end{itemize}
+
+
+
+\subsection{The Horizon Problem}
+
+Before we start our discussion of the Horizon Problem, let us 
+define some terms to help us along the way. 
+
+\begin{figure}[htbp]
+\centering
+\def\imgwidth{0.85\linewidth}
+\includegraphics[width=\imgwidth]{pasted-images/stdiagram1.png}
+\caption{Spacetime Diagram illustrating different cosmological horizons}
+\label{fig:cosmo-horizons}
+\end{figure}
+The first thing to note that all sloped lines correspond to null-rays which are $45^\circ$ with respect to 
+a constant conformal time $\eta$. This is a $\eta$ vs position spacetime diagram.
+\begin{itemize}
+    \item The \textbf{worldline} represents the satellite the position of the satellite at $eta_{0}$.
+    Here, it is clear that the satellite doest not move through space. 
+    \item The \textbf{lightcone} is represented by the grey-shaded area. This is the causal past 
+    of the satellite at $\eta_{0}$. Light signals are represented in the null-ray (the edge of the cone); meanwhile,
+    a fine-tuned signal, with accompanying speed, can be sent within the cone and reach our observer. 
+    \item \textbf{Particle horizon}: the solid "V"-shaped like line. This is the largest comoving distance 
+    a light could travel since the beginning of time. It is clear that it increasing with $\eta$ 
+    due to the increasing expansion rate of the Universe.  
+
+\end{itemize}
+
+
+
+For separate patches of space to be causally connected, 
+then two "lights" must have \textit{communicated} then separated their ways. 
+The greatest comoving distance from which an observer at a particular time $t$ 
+will be able to receive signals is the comoving \textbf{particle horizon}. Mathematically,
+(in conformal time):
+\begin{equation}
+d_{h} = \eta - \eta_{i} = \int \frac{c\,dt}{a(t)}
+\label{eq:label}
+\end{equation}
+
+Suppose you have a receiver at $\eta_{0}$ that is not moving through space; it's \textbf{past light-cone} (grey-shaded area), represents what can influence us today. You can send signals 
+that is travelling less than the speed of light within this region (this is greater than $45^\circ$ w.r.t $\eta_{0}$).
+
+If then suppose, the receiver through time while the universe is expanding, 
+then we must emit a signal within the \textbf{event horizon} (broken-lines) for it to receive a signal at a later $\eta$. 
+
+Since the universe is expanding from all point in space, a "middle" is somewhat relative. 
+If we take a look at the \textbf{particle horizon} (solid lines), then notice that 
+it is also at a $45^\circ$ angle w.r.t to the singularity at $\eta_{i}$. This is the point of symmetry 
+from our perspective.   
+It’s the region of events that can reach us today, but that were not inside the causally connected region at that earlier time.
+The regions corresponding to CMB radiation, say, from opposite directions in the sky, could not have 
+communicated before to have the same temperature. This is the \textbf{horizon problem}.
+
+
+\newpage
+\subsection{The Flatness Problem}
+
+Let us again consider the first Friedman equation given by
+
+\begin{equation}
+H^2 = \frac{\rho}{3} - \frac{K}{a^2}
+\label{eq:label}
+\end{equation}
+
+A useful quantity is the  \textbf{critical density}, defined as the energy density 
+that would make the Universe flat. In other words, when $K =0$. Evidently, 
+\begin{equation}
+\rho_{c} \equiv 3H^2
+\label{eq:fried1}
+\end{equation}
+
+This lets us also define the \textbf{density parameter}
+\begin{equation}
+\Omega = \frac{\rho}{\rho_{c}} = \frac{\rho}{3H^2}
+\label{eq:label}
+\end{equation}
+
+
+\begin{figure}[htbp]
+\centering
+\def\imgwidth{0.65\linewidth}
+\includegraphics[width=\imgwidth]{pasted-images/radiation-matter.png}
+\caption{Radiation and matter dominated Universe \copyright Dodolson}
+\label{fig:radiation-matter}
+\end{figure}
+
+
+Writing down the first Friedman equation in terms of $\Omega$ 
+
+
+\begin{align}
+\label{eq:label}
+H^2 &= \frac{\rho}{3} - \frac{K}{a^2}\\
+\frac{H^2}{\rho_{c}} &= \frac{\Omega}{3} - \frac{K}{\rho_{c} a^2} \, ; \rho_{c} = 3H^2 \\ 
+1 &= \Omega - \frac{K}{H^2 a^2}  \\
+\Omega & = 1 + \frac{K}{\dot{a}^2}
+\end{align}
+
+Notice that $\Omega$ is proportional 
+to the curvature parameter $K$, let us define another density parameter directly tied with the curvature one as
+\begin{equation}
+\Omega_{K} \equiv \Omega - 1 = \frac{K}{\dot{a}^2}
+\label{eq:label}
+\end{equation}
+
+This suggests that for a flat Universe, for $K=0$, then $\Omega = 1$. So when we say
+that the Universe is nearly flat, $|\Omega -  1| \llless 1 $ . This parameter tells us about the curvature of the universe. 
+The WMAP + eCMB + BAO + $H _ { 0 } { } ^ { \mathrm { a \ b } }$ data suggests a curvature parameter 
+of $- 0 . 0 0 2 7 _ { - 0 . 0 0 3 8 } ^ { + 0 . 0 0 3 9 }$ or $|\Omega_{K}| \approx |0.001|$.
+This begs the question, \textbf{if the Universe is already very close to flat today, how close to flat must it have 
+been in the early Universe?}
+
+The title of this sections suggests that a flat universe is problematic (at least with 
+the hot Big Bang as a framework). Let us see why. Again, the first Friedman 
+equation reads
+
+\begin{align}
+\label{eq:label}
+H^2 &= \frac{\rho}{3} - \frac{K}{a^2} \\ 
+\to 3K &= \rho a^2- 3H^2a^2 \\ 
+3K & = \rho a^2 \left( 1 - \frac{\rho_{c}}{\rho}\right)  \\
+3K &= \rho a^2 \left(1- \Omega^{-1}\right)
+\end{align}
+
+
+We know that the Early universe was dominated by 
+radiation and matter (Fig \ref{fig:radiation-matter}) and their respective 
+energy densities. Note that the total energy density of the entire universe is
+simply the sum of vacuum, matter, and radiation. With that, the current energy density of the universe 
+reads
+
+
+\begin{equation}
+\rho = \rho _ { 0 , c } \left[ \Omega _ { \Lambda } + \Omega _ { M } \left( \frac { a _ { 0 } } { a } \right) ^ { 3 } + \Omega _ { R } \left( \frac { a _ { 0 } } { a } \right) ^ { 4 } \right]
+\label{eq:label}
+\end{equation}
+
+Notice that the unit checks out, since in general, $\Omega$, is defined to be the 
+ratio of energy density and the current critical density
+\begin{equation}
+\Omega \equiv \frac{\rho}{\rho_{0,c}}
+\label{eq:label}
+\end{equation}
+
+
+
+If we explicitly write down the Friedman equation in terms of the 
+total energy density we get 
+
+\begin{equation}
+H^2_{0} = \frac{1}{3}\rho _ { 0 , c } \left[ \Omega _ { \Lambda } + \Omega _ { M } \left( \frac { a _ { 0 } } { a } \right) ^ { 3 } + \Omega _ { R } \left( \frac { a _ { 0 } } { a } \right) ^ { 4 } \right]
+\label{eq:label}
+\end{equation}
+
+
+
+And clearly from this construction, the energy densities during the radiation and matter
+epochs are proportional to $a^{-4}$ and $a^{-3}$, respectively. We also know that as we go 
+back in time that the scale factor approaches a small number; and so, the terms represented by 
+$\rho$ dominates. 
+
+
+Let us now shift our attention to 
+\begin{equation}
+3K = \rho a^2 (1- \Omega^{-1})
+\label{eq:label}
+\end{equation}
+
+Note that by virtue of the curvature parameter $K$, 
+the LHS must be a constant. It follows then, that the RHS must "match" this number. For exposition, 
+let us suppose that radiation dominates. It follows then that 
+
+\begin{equation}
+\rho a^2 \propto a^{-2} 
+\label{eq:label}
+\end{equation}
+
+Then, schematically, the first Friedman equation reads as 
+\begin{equation}
+3K \propto a^{-2} (1- \Omega^{-1})
+\label{eq:label}
+\end{equation}
+
+Since the scale factor shrinks as we go back in time, 
+going farther back in time, blows the $a^{-2}$ coefficient. It is clear that 
+to match the small value of $3K$, $(1-\Omega^{-1})$ must decrease when $a^{-2}$ increases. 
+If $(1-\Omega^{-1})$ must be small, then $\Omega$ must be extremely fine tuned to be close to $1$. 
+
+To further demonstrate the issue of the fine-tuning idea (note that this is 
+just for pedagogical purposes and not a realistic measured value), 
+let us consider the value for the constant to be $3K = 0.01$ and $a = 10^{-3}$. So, "forcing" the
+equality for the first Friedman equation (for the sake of demonstration) we have
+
+
+\begin{align}
+\label{eq:label}
+0.01 &= (10^{-3})^{-2}(1- \Omega^{-1}) \\ 
+0.01 &= 10^6 - 10^6\Omega^{-1}\\ 
+\Omega^{-1} &= \frac{10^6 - 0.01}{10^6}\\
+\Omega & = \frac{10^6}{10^6-0.01} \\ 
+&= 1.000000001
+\end{align}
+
+
+This already requires $\Omega$ to be unity to about eight decimal places. If we go back in time, 
+and suppose, a modest scale factor of around $a=10^{-5}$, then $\Omega$ must be unity to about 
+twelve decimal places. Clearly, this fine tuning gets worse as we go farther back in time. 
+If we want to arrive at the flat universe that we see today, we must fine-tine at an 
+incredibly unimaginable precision. This is the flatness problem.   
 
 
 
 
-\hspace{\parindent} In this chapter, a review of literature related to 
-the problem statement or the area of research is presented. It is 
-expected that you will cite several journal articles, books, and other
-references in this chapter.
+\newpage
+\section{Inflation as a Solution}
+The horizon problem is brought upon the apparent homogeneity 
+of the universe today, despite having causally disconnected patches 
+under the \textit{hot Big Bang} model. 
 
-The bibliography is located in the file named {\tt References.tex}. Note
-that a strict format must be followed when writing your references. 
-Examples on how to format books \cite{cohen1995}, journal articles 
-\cite{may1976}, papers from conference proceedings \cite{pinol&banzon2008},
-thesis \cite{pinol2008}, an online resource \cite{pennabogota}, and 
-unpublished works \cite{stauffer} are shown in {\tt References.tex}. 
+Suppose we have a period of rapid expansion of the universe 
+driven by a negative pressure, $p = \rho w$, with $w<0$. This implies that 
+$p \approx -\rho$  
 
-A name is associated with each entry in the bibliography. For example, in
-\cite{cohen1995}, the entry is named {\tt cohen1995}. To cite this entry,
-use the \verb+\cite+ command together with the entry's name, i.e.,
-\verb+\cite{cohen1995}+. \LaTeX~ will automatically take care of the 
-proper numbering of your references.
+\section{The Quantum Initial Conditions}
+How do we create the primordial density fluctuations that served 
+as the seeds of the structure of the Universe?
 
-Note that citations may not appear properly the first time you typeset
-your document (i.e., you'll see question marks instead). When that happens, 
-simply typeset your document a second time to correctly show the citations.
+
